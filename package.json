@@ -39,7 +39,8 @@
     "dist/",
     "ios/",
     "android/",
-    "CapacitorDeliciousClipboard.podspec"
+    "CapacitorDeliciousClipboard.podspec",
+    "Package.swift"
   ],
   "keywords": [
     "capacitor",
