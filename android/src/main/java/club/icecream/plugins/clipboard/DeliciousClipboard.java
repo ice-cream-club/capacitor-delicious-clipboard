@@ -1,12 +1,12 @@
 package club.icecream.plugins.clipboard;
 
 import com.getcapacitor.JSObject;
-import com.getcapacitor.NativePlugin;
+import com.getcapacitor.annotation.CapacitorPlugin;
 import com.getcapacitor.Plugin;
 import com.getcapacitor.PluginCall;
 import com.getcapacitor.PluginMethod;
 
-@NativePlugin
+@CapacitorPlugin(name = "DeliciousClipboard")
 public class DeliciousClipboard extends Plugin {
 
     @PluginMethod
